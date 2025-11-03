@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard - Tuition Classes</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Student Panel</h2>
+      <p id="userEmail"></p>
+      <button onclick="logout()" class="logout-btn">Logout</button>
+      <hr>
+      <button onclick="showTab('schedule')">📅 Schedule</button>
+      <button onclick="showTab('notes')">📘 Notes</button>
+      <button onclick="showTab('fees')">💰 Fees</button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <!-- Schedule -->
+      <div id="schedule" class="tab-content">
+        <h3>Class Schedule</h3>
+        <ul id="scheduleList" class="card-list"></ul>
+      </div>
+
+      <!-- Notes -->
+      <div id="notes" class="tab-content" style="display:none">
+        <h3>Study Notes</h3>
+        <ul id="notesList" class="card-list"></ul>
+      </div>
+
+      <!-- Fees -->
+      <div id="fees" class="tab-content" style="display:none">
+        <h3>Fee Records</h3>
+        <ul id="feesList" class="card-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase & JS -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-storage.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="student.js"></script>
+</body>
+</html>

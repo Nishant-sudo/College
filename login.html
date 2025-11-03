@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Signup</title>
+  <style>
+    body { font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background: #f0f0f0; }
+    .form-container { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); width: 300px; }
+    h2 { text-align: center; color: #0072ff; margin-bottom: 20px; }
+    input { display: block; width: 100%; margin: 10px 0; padding: 10px; border-radius:5px; border:1px solid #ccc; }
+    button { padding: 10px; width: 48%; margin: 5px 1%; background: #0072ff; color: #fff; border: none; border-radius:5px; cursor: pointer; }
+    button:hover { background: #005bb5; }
+    .error { color: red; font-size: 0.9rem; margin-top: 5px; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Login / Signup</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <div>
+      <button id="loginBtn">Login</button>
+      <button id="signupBtn">Signup</button>
+    </div>
+    <div id="errorMsg" class="error"></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
